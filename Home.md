@@ -1,4 +1,4 @@
-# **Welcome to the GOL_Training_Ground_17 wiki!**
+# **Welcome to the Training Ground 2017 wiki!**
 
 The Guerrillas of Liberation Training Ground is an automated, dynamically created training mission for ARMA 3. It allows Squad Leaders or other training personnel to quickly set up training sessions from pre-made templates. These templates can be further customised through Zeus. This allows Guerrillas of Liberation to train for any scenario.
 
