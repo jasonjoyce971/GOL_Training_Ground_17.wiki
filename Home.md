@@ -8,4 +8,3 @@ This Wiki aims to show the different facilities available with instructions on h
 
 1. Initial Loading
 2. Army Air Corps Training Centre
-* Raven Solo Flight Practice
