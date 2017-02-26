@@ -1,6 +1,6 @@
 Initial loading of the training ground is carried out in much the same way as any other mission. Players select their slots from the lobby screen, the mission then progresses to the briefing screen before proceeding into game world. The training ground does offer a facility to change side or even faction prior to entering game world. This allows the training leader to adjust the equipment used by players prior to the training session.
 
-To adjust the faction to be played, all players should first enter slots of the relative side in the lobby. The training ground has all the usual clan slots available for each faction.
+To adjust the faction to be played, all players should first enter slots of the relative side in the lobby. The training ground has all the usual clan slots available for each side.
 
 After progressing to the briefing screen, the training leader can change the faction to be played by adjusting the framework options. To do this, select "Configure Addons" on the map screen:
 
