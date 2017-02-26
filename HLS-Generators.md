@@ -1,0 +1,20 @@
+The AAC Training Centre features 7 automatic HLS generators for training sessions and 3 for personal training or solo play:
+
+* Raven Normal Operations
+* Raven Urban Operations
+* Raven Special Operations
+* Raven Air Assault Operations
+* Giant Normal Operations
+* Giant Sling Load Operations
+* Condor VTOL Operations
+* Raven Solo Practice
+* Giant Solo Practice
+* Condor Solo Practice
+
+These generators are all based on the same Finite State Machine and will randomly select an HLS from a pool of over 75 separate locations within a 5km radius from the airport. Each HLS pool is based on the callsign so the aircraft will always be capable of landing in the area.
+
+To begin the exercise, select the relevant action from the AAC Training Centre laptop.
+
+For solo practice sessions, you must enter the pilot seat to begin the FSM, group training sessions begin straight away.
+
+Solo practice will cancel if you leave the aircraft or die. Group sessions must be reset from the AAC Training Centre laptop.
