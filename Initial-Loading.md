@@ -13,3 +13,5 @@ Use the drop down menu at the top to select the gear module then select the requ
 The mission can now be started up and all players will be appropriately equipped.
 
 This facility also ensures that enemy forces and vehicles spawned by the various training exercises are appropriate to the chosen faction. If you opt to play as NATO, you will be issued NATO vehicles and will fight against CSAT. 
+
+This method can also be used to toggle between basic and advanced medical settings. Simply select Settings_ACE from the drop down menu then change the setting to the desired option.
