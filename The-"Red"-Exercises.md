@@ -1,4 +1,6 @@
-The Red Exercises get a special mention since they can impact the training session a great deal.  
+The Red Exercises get a special mention since they can impact the training session a great deal. They are selected from the AAC Training Centre laptop at the airport.
+
+![](https://github.com/jasonjoyce971/GOL_Training_Ground_17/blob/master/Images/20170316144415_1.jpg)
 
 **Emergency Procedures**
 
