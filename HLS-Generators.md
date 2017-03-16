@@ -15,6 +15,10 @@ These generators are all based on the same Finite State Machine and will randoml
 
 To exercises can be selected from the AAC Training Centre laptop. Blue options are solo flights, yellow options are designed for official AAC training sessions.
 
+![](https://github.com/jasonjoyce971/GOL_Training_Ground_17/blob/master/Images/20170316144412_1.jpg)
+
+![](https://github.com/jasonjoyce971/GOL_Training_Ground_17/blob/master/Images/20170316144357_1.jpg)
+
 For solo practice sessions, you must enter the pilot seat to begin the FSM. Solo practice will cancel if you leave the aircraft or die.  
 
 Group sessions are controlled by the user that selects the action from the laptop. This should be the instructor leading the training so he can control the pace of the training. Group sessions must be reset from one of the training area control laptops.
